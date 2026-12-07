@@ -1,7 +1,7 @@
-# StackOverflow Search Engine Project
+# StackOverflow Search Engine Project (B.Tech CSE - 2016)
 
 
-**2016 B.Tech CSE StackOverflow Search Engine project** — A full-stack, cloud-ready search engine application developed to scrape, index, and query questions from various StackExchange forums (specifically Artificial Intelligence, askUbuntu, and Astronomy).
+I built this project during my bachelor's, A full-stack, cloud-ready search engine application developed to scrape, index, and query questions from various StackExchange forums (specifically Artificial Intelligence, askUbuntu, and Astronomy).
 
 The project is structured into two main phases:
 1. **Data Ingestion (Crawlers)**: Built using Scrapy, BeautifulSoup4, and SQLAlchemy to crawl StackExchange sites and store questions, tags, links, and stats in a PostgreSQL database.
